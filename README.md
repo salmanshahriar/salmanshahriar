@@ -3,7 +3,7 @@
 **Full-Stack Software Developer** specializing in **Product Engineering**, with **3 years** of experience. Built and deployed **more than 10 products** to production. Experienced in **frontend**, **UI/UX**, **backend**, **DevOps**, **developer tooling**, **optimization**, and **maintenance**.
 
 More information: <a href="https://salmanshahriar.com" target="_blank" rel="noopener noreferrer">salmanshahriar.com</a> ,
-Connect me on LinkedIn: <a href="https://www.linkedin.com/in/salman-shahriar" target="_blank" rel="noopener noreferrer">/in/salman-shahriar</a>
+connect me on LinkedIn: <a href="https://www.linkedin.com/in/salman-shahriar" target="_blank" rel="noopener noreferrer">/in/salman-shahriar</a>
 ## **Links**
 <div>
  
